@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VERA RESIDENCE — Dış cepheden daire içine, salondan spa banyoya ve ebeveyn süitine 3 boyutlu scroll mimari tanıtım deneyimi." />
+  <title>VERA RESIDENCE — Örnek Proje | 3D Mimari Tur</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Minimalist Preloader -->
+  <div id="preloader" class="preloader" aria-live="polite">
+    <div class="preloader-inner">
+      <div class="preloader-eyebrow">ÖRNEK PROJE • MİMARİ DENEYİM</div>
+      <div class="preloader-brand">VERA RESIDENCE</div>
+      <div class="preloader-track" aria-hidden="true">
+        <div id="preloader-bar" class="preloader-bar"></div>
+      </div>
+      <div class="preloader-meta">
+        <span>3D MİMARİ SAHNELER HAZIRLANIYOR</span>
+        <span id="preloader-percent">%0</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fixed Minimal Top Navigation -->
+  <header class="site-header" id="site-header">
+    <a href="#tour-stage" class="brand" data-chapter="exterior">
+      <span class="brand-name">VERA RESIDENCE</span>
+      <span class="brand-tag">ÖRNEK PROJE</span>
+    </a>
+
+    <nav class="chapter-nav" aria-label="Bölüm navigasyonu">
+      <button type="button" class="nav-link is-active" data-chapter="exterior">Dış Cephe</button>
+      <button type="button" class="nav-link" data-chapter="living">Salon &amp; Mutfak</button>
+      <button type="button" class="nav-link" data-chapter="bath">Banyo</button>
+      <button type="button" class="nav-link" data-chapter="bedroom">Yatak Odası</button>
+    </nav>
+
+    <a href="#iletisim" class="header-cta" id="cta-scroll-btn">Bilgi Al</a>
+  </header>
+
+  <main>
+    <!-- Pinned 3D Scroll Stage -->
+    <section id="tour-stage" class="tour-stage" aria-label="3 boyutlu mimari daire turu">
+      <div class="stage-sticky">
+        <canvas id="tour-canvas"></canvas>
+        <div class="stage-vignette" aria-hidden="true"></div>
+
+        <!-- Right-Side Vertical Architectural Rail -->
+        <aside class="arch-rail" aria-label="Tur ilerleme durumu">
+          <div class="rail-readout" id="rail-readout">CEPHEDEN GİRİŞ</div>
+          <div class="rail-track-wrap">
+            <div class="rail-track" aria-hidden="true">
+              <div class="rail-fill" id="rail-fill"></div>
+            </div>
+            <div class="rail-dots">
+              <button type="button" class="rail-dot is-active" data-chapter="exterior" aria-label="01 Dış Cephe">
+                <span>01</span>
+              </button>
+              <button type="button" class="rail-dot" data-chapter="living" aria-label="02 Salon ve Mutfak">
+                <span>02</span>
+              </button>
+              <button type="button" class="rail-dot" data-chapter="bath" aria-label="03 Spa Banyo">
+                <span>03</span>
+              </button>
+              <button type="button" class="rail-dot" data-chapter="bedroom" aria-label="04 Ebeveyn Yatak Odası">
+                <span>04</span>
+              </button>
+            </div>
+          </div>
+          <div class="rail-percent" id="rail-percent">0%</div>
+        </aside>
+
+        <!-- Choreographed Floating Architectural Overlays -->
+        <div class="overlays-layer">
+          <!-- Sahne 1: Hero / Dış Cephe -->
+          <article class="overlay-card overlay-hero" data-cue="hero">
+            <div class="eyebrow">BUTİK MİMARİ KONUT • ÖRNEK PROJE</div>
+            <h1 class="hero-title">VERA RESIDENCE</h1>
+            <p class="hero-subtitle">
+              Akşam ışığında şekillenen yalın cephe mimarisi; doğal taş, masif ceviz ve ferah iç mekanların kusursuz uyumu.
+            </p>
+            <div class="scroll-cue">
+              <span>Dairenin içine girmek için kaydırın</span>
+              <span class="scroll-line" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <!-- Sahne 2: Cephe Detayı -->
+          <article class="overlay-card overlay-pill" data-cue="facade">
+            <div class="pill-title">PANORAMİK CAM CEPHE</div>
+            <p class="pill-desc">Isı ve ses yalıtımlı alüminyum doğrama, gizli LED dikey cephe aydınlatması.</p>
+          </article>
+
+          <!-- Sahne 3: Salon & Ada Mutfak -->
+          <article class="overlay-card overlay-spec overlay-left" data-cue="living">
+            <div class="spec-tag">01 / SALON &amp; ADA MUTFAK</div>
+            <h2 class="spec-heading">Ferahlığın Yeni Ölçüsü</h2>
+            <div class="spec-grid">
+              <div class="spec-cell">
+                <span class="spec-label">Net Yaşam Alanı</span>
+                <strong class="spec-value">58 m²</strong>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Tavan Yüksekliği</span>
+                <strong class="spec-value">3.20 m <small>Gizli LED tavan</small></strong>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Ada Tezgah</span>
+                <strong class="spec-value">Calacatta Mermer <small>Şelale kesim</small></strong>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Zemin Kaplama</span>
+                <strong class="spec-value">Masif Meşe Parke</strong>
+              </div>
+            </div>
+            <p class="spec-desc">
+              Geniş yemek bölümü, özel üretim masif ahşap mutfak dolapları ve monoblok doğal mermer ada tezgah.
+            </p>
+          </article>
+
+          <!-- Sahne 4: İç Koridor -->
+          <article class="overlay-card overlay-caption" data-cue="corridor">
+            <div class="spec-tag">02 / GALERİ KORİDOR</div>
+            <p class="caption-desc">Tavana kadar uzanan özel tasarım masif ceviz kapılar ve akustik yalıtımlı geçiş.</p>
+          </article>
+
+          <!-- Sahne 5: Spa Banyo -->
+          <article class="overlay-card overlay-spec overlay-right" data-cue="bath">
+            <div class="spec-tag">03 / SPA BANYO</div>
+            <h2 class="spec-heading">Doğal Taş &amp; Mermer İşçiliği</h2>
+            <div class="spec-grid">
+              <div class="spec-cell">
+                <span class="spec-label">Banyo Alanı</span>
+                <strong class="spec-value">11.5 m²</strong>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Mermer Kalitesi</span>
+                <strong class="spec-value">1. Sınıf İtalyan Mermer <small>120×240 cm damarlı plaka</small></strong>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Lavabo &amp; Ünite</span>
+                <strong class="spec-value">Oyma Bazalt Taş &amp; Masif Ceviz</strong>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Donanım</span>
+                <strong class="spec-value">Ankastre Mat Armatür &amp; LED Ayna</strong>
+              </div>
+            </div>
+            <p class="spec-desc">
+              Yerden tavana kesintisiz doğal taş kaplama, temperli walk-in duşakabin ve gün ışığı gizli LED ayna.
+            </p>
+          </article>
+
+          <!-- Sahne 6: Ebeveyn Yatak Odası -->
+          <article class="overlay-card overlay-spec overlay-left" data-cue="bedroom">
+            <div class="spec-tag">04 / EBEVEYN SÜİTİ</div>
+            <h2 class="spec-heading">Dinginlik ve Panoramik Manzara</h2>
+            <div class="spec-grid">
+              <div class="spec-cell">
+                <span class="spec-label">Süit Alanı</span>
+                <strong class="spec-value">26 m² <small>Giyinme bölümü dahil</small></strong>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Duvar Dokusu</span>
+                <strong class="spec-value">İtalyan Mikrosement Sıva <small>El uygulaması</small></strong>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Gardırop</span>
+                <strong class="spec-value">Tavana Kadar Gömme Ceviz</strong>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Cephe</span>
+                <strong class="spec-value">Panoramik Sürme Cam Balkon</strong>
+              </div>
+            </div>
+            <p class="spec-desc">
+              Antrasit dokulu duvarlar, pirinç sarkıt aydınlatmalar ve şehir manzarasına açılan geniş balkon.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Single-Page Architectural Summary & Inquiry Section -->
+    <section id="iletisim" class="closing-section" aria-label="Proje özeti ve iletişim">
+      <div class="closing-container">
+        <div class="closing-summary">
+          <div class="eyebrow">MİMARİ ÖZET • KAT 04 ÖRNEK DAİRE</div>
+          <h2 class="closing-title">Yaşam Alanınızı Yerinde İnceleyin</h2>
+          <p class="closing-subtitle">
+            Her detayı özenle tasarlanan VERA RESIDENCE örnek dairesi için özel mimari sunum ve birebir randevu oluşturabilirsiniz.
+          </p>
+
+          <div class="summary-strip">
+            <div class="summary-item">
+              <span>DAİRE TİPİ</span>
+              <strong>3+1 Butik Daire</strong>
+            </div>
+            <div class="summary-item">
+              <span>ALAN ÖLÇÜSÜ</span>
+              <strong>158 m² Brüt / 132 m² Net</strong>
+            </div>
+            <div class="summary-item">
+              <span>KONFOR</span>
+              <strong>Yerden Isıtma &amp; Akıllı Ev</strong>
+            </div>
+            <div class="summary-item">
+              <span>TESLİM TAKVİMİ</span>
+              <strong>2026 Teslim</strong>
+            </div>
+          </div>
+
+          <button type="button" class="replay-btn" id="replay-tour-btn">
+            <span class="replay-icon" aria-hidden="true">↑</span>
+            <span>3D Turu Başa Sar</span>
+          </button>
+        </div>
+
+        <div class="inquiry-panel">
+          <div class="inquiry-head">
+            <span class="spec-tag">ÖZEL SUNUM RANDEVUSU</span>
+            <h3>Bilgi &amp; Katalog Talebi</h3>
+          </div>
+
+          <form
+            id="inquiry-form"
+            class="inquiry-form"
+            name="randevu-talebi"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+          >
+            <input type="hidden" name="form-name" value="randevu-talebi" />
+            <p class="hidden-field">
+              <label>Bunu doldurmayın: <input name="bot-field" /></label>
+            </p>
+
+            <div class="form-field">
+              <label for="full-name">Ad Soyad</label>
+              <input id="full-name" name="name" type="text" placeholder="Adınız ve soyadınız" required />
+            </div>
+
+            <div class="form-field">
+              <label for="phone">Telefon</label>
+              <input id="phone" name="phone" type="tel" placeholder="05XX XXX XX XX" required />
+            </div>
+
+            <div class="form-field">
+              <label for="email">E-posta</label>
+              <input id="email" name="email" type="email" placeholder="ornek@alanadi.com" required />
+            </div>
+
+            <button type="submit" class="submit-btn">Randevu Talep Et</button>
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <span>VERA RESIDENCE — ÖRNEK PROJE</span>
+        <span>3D Mimari Konut Tanıtımı</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
